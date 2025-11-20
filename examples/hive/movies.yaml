@@ -1,0 +1,10 @@
+metrics:
+  - examples/hive/movies_metric.yaml
+inputs:
+  movies:
+    file:
+      path: examples/file_inputs/movies.csv
+output:
+  file:
+    dir: /examples/output
+showPreviewLines: 10
